@@ -18,6 +18,10 @@
 
 ## 界面预览
 
+### 文章页效果
+
+![文章页点赞按钮](screenshot-front.png)
+
 ### 后台设置
 
 ![后台设置](screenshot-settings.jpg)
