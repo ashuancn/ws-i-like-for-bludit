@@ -14,6 +14,14 @@
 | 后台可视化开关 | 插件设置页可开关按钮、改按钮文字、控制计数显示、设置已赞后隐藏 |
 | 图标零依赖 | 大拇指用内联 SVG 绘制，不依赖任何图标字体 |
 
+---
+
+## 界面预览
+
+### 后台设置
+
+![后台设置](screenshot-settings.jpg)
+
 ## 2. 环境要求
 
 - **Bludit 3.x**（3.14 / 3.16 已验证）
@@ -29,7 +37,8 @@ bl-plugins/ws-i-like/
 ├── ajax.php               # 独立 AJAX 接口，负责 +1 并写盘
 ├── languages/
 │   └── en.json            # 后台显示名与描述（当前只有英文）
-└── README.md              # 本文件（目录下另有 ScreenShot.jpg / Sitting.jpg 为使用截图，可删）
+├── screenshot-settings.jpg # 后台设置页截图
+└── README.md              # 本文件
 ```
 
 运行期生成的数据：
