@@ -1,0 +1,18 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# 运行期数据（由 Bludit 在站点侧生成，不进版本库）
+likes.json
+db.php
+
+# 临时与备份
+*.log
+*.bak
+*_preview.html
+_backup/
