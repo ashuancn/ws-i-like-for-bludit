@@ -2,6 +2,6 @@
     "plugin-data":
     {
         "name": "WS I Like",
-        "description": "Display I Like on any Bludit CMS page."
+        "description": "Adds a like button to Bludit article pages. Readers click to increment a per-article counter stored in a JSON file; no database, no login, no page reload."
     }
 }

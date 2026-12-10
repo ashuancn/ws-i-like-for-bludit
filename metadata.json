@@ -6,5 +6,5 @@
     "releaseDate": "2026-12-05",
     "license": "MIT",
     "compatible": "3.14,3.16",
-    "notes": "文章点赞插件 - 在文章底部显示大拇指点赞按钮，读者点击即可点赞。图标用内联 SVG，不依赖图标字体；后台可开关、改文字、控计数、设置已赞后隐藏。"
+    "notes": "Like button for Bludit articles. Readers click a thumbs-up next to the category/tag row to increment a per-article counter stored in a JSON file. The icon is an inline SVG, so no icon font is required. Admin settings: enable, button label, show count, hide after liked."
 }
